@@ -1,0 +1,3 @@
+# Photos are only served through public/photo.php (which checks the display key
+# and retention). Block direct web access in case the whole project sits in htdocs.
+Require all denied
