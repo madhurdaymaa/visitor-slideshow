@@ -1,0 +1,6 @@
+# If the whole repo is copied into XAMPP's htdocs, only /public should be reachable.
+# This blocks .env, src/, sql/, tests/, scripts/, storage/ and the markdown docs.
+<FilesMatch "^\.|\.(md|sql|example)$">
+  Require all denied
+</FilesMatch>
+RedirectMatch 403 /(src|sql|tests|scripts|storage)(/|$)
